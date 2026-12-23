@@ -1,0 +1,1 @@
+{"port":8765,"providers":[{"api_key":"YOUR_API_KEY_HERE","base_url":"https://example.com/v1","enabled":true,"model":"your-model-name","name":"provider-a","needs_key":true,"timeout":120},{"api_key":"","base_url":"https://another-example.com/v1","enabled":true,"model":"another-model-name","name":"provider-b","needs_key":false,"timeout":120}]}
